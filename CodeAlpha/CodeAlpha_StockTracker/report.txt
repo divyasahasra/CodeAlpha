@@ -1,0 +1,4 @@
+APPLE : $18000
+TESLA : $62500
+
+Total Investment = $80500
